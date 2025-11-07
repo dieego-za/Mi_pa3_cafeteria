@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Café Aroma - Videos</title>
+  <link rel="icon" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/4f2b8f6c9a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header fixed">
+    <nav class="nav container">
+      <a class="brand" href="index.html">Café Aroma</a>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a class="active" href="videos.html">Videos</a></li>
+      
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+      </ul>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container videos-main">
+    <h1>Tutoriales y Presentaciones</h1>
+
+    <section class="video-row">
+      <div class="video-wrap">
+        <!-- YouTube embed responsive -->
+        <div class="embed">
+          <iframe src="https://www.youtube.com/embed/35Cq5nXNiUw" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p>Cómo preparar un espresso perfecto (YouTube)</p>
+      </div>
+
+      <div class="video-wrap">
+        <!-- Vimeo embed responsive -->
+        <div class="embed">
+          <iframe src="https://player.vimeo.com/video/76979871" title="Vimeo video" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p>Recorrido del local (Vimeo)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Audio: Música ambiente</h2>
+      <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Tu navegador no soporta la reproducción de audio.
+      </audio>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Café Aroma</h4>
+      </div>
+    </div>
+    <p class="copy">© <span id="year4"></span> Café Aroma</p>
+  </footer>
+
+<script>
+document.getElementById('year4').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

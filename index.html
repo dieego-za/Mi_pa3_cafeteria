@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Café Aroma - Inicio</title>
+  <link rel="icon" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome CDN para iconos (texto) -->
+  <script src="https://kit.fontawesome.com/4f2b8f6c9a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="index.html">Café Aroma</a>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="videos.html">Videos</a></li>
+      
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay">
+        <h1>Café Aroma</h1>
+        <p>El mejor café artesanal — sabor que despierta tus sentidos.</p>
+        <a class="btn" href="#productos">Ver Productos</a>
+      </div>
+    </section>
+
+    <section id="productos" class="container cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=80&auto=format&fit=crop" alt="Taza de café">
+        <h3>Espresso Clásico</h3>
+        <p>Intenso, cremoso y equilibrado. Ideal para empezar el día.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=1200&q=80&auto=format&fit=crop" alt="Café con leche">
+        <h3>Latte Artesanal</h3>
+        <p>Espuma sedosa y granos seleccionados para una experiencia suave.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1505765050158-6a1b7f0a3c78?w=1200&q=80&auto=format&fit=crop" alt="Postre y café">
+        <h3>Combo Café + Postre</h3>
+        <p>Combina tu bebida favorita con un dulce preparado en casa.</p>
+      </article>
+    </section>
+
+    <section class="info container">
+      <article>
+        <h2>Nuestra Historia</h2>
+        <p>En Café Aroma seleccionamos granos de origen responsable y trabajamos cada taza con dedicación. Ven a disfrutar un ambiente acogedor y una atención personalizada.</p>
+      </article>
+      <aside class="hours">
+        <h3>Horario</h3>
+        <p>Lun - Vie: 7:00 - 20:00<br>Sáb - Dom: 8:00 - 22:00</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Café Aroma</h4>
+        <p>Dirección ejemplo · Lima, Perú</p>
+        <p><a href="mailto:contacto@cafearoma.example">contacto@cafearoma.example</a></p>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <div class="social">
+          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i> Facebook</a><br>
+          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <a href="index.html">Inicio</a><br>
+        <a href="blog.html">Blog</a><br>
+        <a href="galeria.html">Galería</a><br>
+        <a href="videos.html">Videos</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Café Aroma · Todos los derechos reservados</p>
+  </footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
